@@ -1,20 +1,29 @@
 <div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+  <h1>Shirleen Murugi Portfolio</h1>
+  <p>Frontend Developer | Crafting Intuitive Web Experiences</p>
+  <img width="1200" height="475" alt="Portfolio Banner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
 </div>
 
-# Run and deploy your AI Studio app
+---
 
-This contains everything you need to run your app locally.
+## Live Demo
 
-View your app in AI Studio: https://ai.studio/apps/temp/1
+View the portfolio live here: [Portfolio Link](https://murugishirleen-dotcom.github.io/Shirleen-portfolio/)
 
-## Run Locally
+---
 
-**Prerequisites:**  Node.js
+## Features
 
+- Built with **React + TypeScript (TSX)**  
+- Fully responsive and mobile-friendly  
+- Clean and maintainable code structure  
+- Showcases projects, skills, and contact info  
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+---
+
+## Local Setup
+
+1. **Clone the repository:**
+
+```bash
+git clone https://github.com/murugishirleen-dotcom/Shirleen-portfolio.git
